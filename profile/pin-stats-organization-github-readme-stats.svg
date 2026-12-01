@@ -122,14 +122,14 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">Latest version of personal website using AI agentic flow and</tspan><tspan dy="1.2em" x="25">modern technologies</tspan>
+      <tspan dy="1.2em" x="25">Personal site and book hub for the-whiz.dev &#8212; static-first</tspan><tspan dy="1.2em" x="25">Astro, Tailwind CSS v4, and TypeScript in EN, RO, and DE.</tspan>
     </text>
 
     <g transform="translate(30, 65)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
-      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#ff5a03" />
-      <text data-testid="lang-name" class="gray" x="15">Astro</text>
+      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#3178c6" />
+      <text data-testid="lang-name" class="gray" x="15">TypeScript</text>
     </g>
     </g>
     </g>
